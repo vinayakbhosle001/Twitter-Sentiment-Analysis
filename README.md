@@ -44,6 +44,7 @@ Once you have created an app on twitter and installed all the dependencies by ru
 ## Authors
 
 Muhammad Ali Zia
+Vinayak Bhosle (Enhancements & Analysis)
 
 ## License
 
